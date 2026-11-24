@@ -1,0 +1,1 @@
+{"description":"Moody — one word for your Wi-Fi. Picks the funniest, truest single word for home Wi-Fi and writes it to /output/entry.txt.","license":"MIT","main":"main.ts","name":"u-tuan-muda-one-word-for-your-wi-fi-a1b4fd72","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
